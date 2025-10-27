@@ -1,4 +1,3 @@
-Got it 👍 — here’s a clean, **GitHub-ready `README.md`** for your Kubernetes Minikube project **without any mention of the internship**:
 
 ---
 
@@ -173,6 +172,6 @@ By completing this project, you will:
 
 ### 👨‍💻 Author
 
-**Name:** Adesh
+**Name:** Adesh AJ
 
 ```
